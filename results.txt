@@ -1,0 +1,10 @@
+Independent explicit line-graph BFS checks: 94 dumbbells and 8 complete graphs.
+Exact parameter pairs checked (orders 3-163): 364202
+All 160 orders 3-162 have strictly positive gaps.
+n | K_n | best dumbbell | gap | pairs | maximizing a:b:path length
+159 | 155794083 | 153137999 | 2656084 | 6320 | 66:66:28
+160 | 159775920 | 157868000 | 1907920 | 6400 | 66:66:29
+161 | 163833600 | 162703395 | 1130205 | 6480 | 66:67:29
+162 | 167968080 | 167678050 | 290030 | 6561 | 67:67:29
+163 | 172180323 | 172736923 | -556600 | 6642 | 67:68:29
+All exact checks passed. No global maximizer claim is made.
